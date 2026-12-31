@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jeffersonnotario_sys.syncledpixel",
+        "sha256_cert_fingerprints": ["D3:94:34:32:49:D3:BD:8A:15:57:3B:F9:FE:E6:42:21:9B:60:F3:2D:A3:76:FE:F3:3E:9A:DD:21:CD:7D:83:A6"]
+      }
+    }]
